@@ -74,7 +74,7 @@
             this.lblResul2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblResul2.Location = new System.Drawing.Point(314, 176);
             this.lblResul2.Name = "lblResul2";
-            this.lblResul2.Size = new System.Drawing.Size(168, 16);
+            this.lblResul2.Size = new System.Drawing.Size(167, 16);
             this.lblResul2.TabIndex = 3;
             this.lblResul2.Text = "____________________";
             this.lblResul2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -151,7 +151,7 @@
             // btn_dividir
             // 
             this.btn_dividir.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_dividir.Location = new System.Drawing.Point(599, 199);
+            this.btn_dividir.Location = new System.Drawing.Point(480, 61);
             this.btn_dividir.Name = "btn_dividir";
             this.btn_dividir.Size = new System.Drawing.Size(97, 40);
             this.btn_dividir.TabIndex = 10;
@@ -183,7 +183,8 @@
             // 
             // txtN1
             // 
-            this.txtN1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) | System.Windows.Forms.AnchorStyles.Left)));
+            this.txtN1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left)));
             this.txtN1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtN1.ForeColor = System.Drawing.SystemColors.WindowText;
             this.txtN1.Location = new System.Drawing.Point(349, 79);
@@ -229,6 +230,7 @@
             this.calculatorPanel.ResumeLayout(false);
             this.calculatorPanel.PerformLayout();
             this.ResumeLayout(false);
+
         }
 
         private System.Windows.Forms.Panel calculatorPanel;
